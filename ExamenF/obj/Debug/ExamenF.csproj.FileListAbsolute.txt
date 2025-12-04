@@ -1,0 +1,7 @@
+C:\Users\rodri\source\repos\ExamenF\ExamenF\bin\Debug\ExamenF.exe.config
+C:\Users\rodri\source\repos\ExamenF\ExamenF\bin\Debug\ExamenF.exe
+C:\Users\rodri\source\repos\ExamenF\ExamenF\bin\Debug\ExamenF.pdb
+C:\Users\rodri\source\repos\ExamenF\ExamenF\obj\Debug\ExamenF.csproj.AssemblyReference.cache
+C:\Users\rodri\source\repos\ExamenF\ExamenF\obj\Debug\ExamenF.csproj.CoreCompileInputs.cache
+C:\Users\rodri\source\repos\ExamenF\ExamenF\obj\Debug\ExamenF.exe
+C:\Users\rodri\source\repos\ExamenF\ExamenF\obj\Debug\ExamenF.pdb
